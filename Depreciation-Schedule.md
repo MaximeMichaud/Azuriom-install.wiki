@@ -10,7 +10,7 @@ Which means :
 [MariaDB](https://endoflife.date/mariadb)
 
 ---
-Future depreciation planned :
+**Future depreciation planned :**
 
 PHP 7.3 to be removed before 6 Dec 2020.
 
