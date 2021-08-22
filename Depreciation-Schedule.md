@@ -1,6 +1,6 @@
 _**The script is not following any depreciation by himself.**_
 
-We follow future depreciation of the packages that are installed.
+We follow future depreciation of the packages that are supported.
 Which means :
 
 [PHP](https://www.php.net/supported-versions.php)
