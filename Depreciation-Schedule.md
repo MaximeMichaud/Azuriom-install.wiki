@@ -13,8 +13,6 @@ _Which means :_
 ---
 **Future depreciation planned :**
 
-PHP 7.3 to be removed before 6 Dec 2021.
-
 PHP 7.4 to be removed before 28 Nov 2022.
 
 MariaDB 10.3 to be removed before 25 May 2023.
